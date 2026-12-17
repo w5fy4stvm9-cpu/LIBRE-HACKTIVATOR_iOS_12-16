@@ -1,3 +1,6 @@
+> **Credit:** This is a copy of the [anubis770](https://github.com/anubis770) project's [LIBRE-HACKTIVATOR_iOS_12-16](https://github.com/anubis770/LIBRE-HACKTIVATOR_iOS_12-16). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license (LICENSE) is kept unchanged.
+
+
 # LIBRE-HACKTIVATOR 12-16
 
 `LIBRE-HACKTIVATOR 12-16` is an iCloud/Activation Lock bypass toolkit for checkm8-capable iOS devices, built around shell and python scripts, and bundled palera1n assets.
